@@ -1,0 +1,8 @@
+# The role: Git hosting.
+apiVersion: gitops.podcd.io/v1
+kind: Group
+metadata:
+  name: forge
+spec:
+  applications:
+    - gitea

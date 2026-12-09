@@ -1,0 +1,11 @@
+# What every host shares: the default values of each application, lowest first.
+apiVersion: gitops.podcd.io/v1
+kind: Environment
+metadata:
+  name: home
+spec:
+  values:
+    - manifests/values.yaml
+    - manifests/caddy/values.yaml
+    - manifests/gitea/values.yaml
+    - manifests/prometheus/values.yaml

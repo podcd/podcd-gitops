@@ -1,0 +1,8 @@
+images:
+  caddy: docker.io/library/caddy:2.11.9
+
+caddy:
+  # Rootless podman cannot publish ports below 1024 by default.
+  port: 8080
+  # Loopback unless a host opens it (values/hosts/node-1/values-edge.yaml).
+  listen: 127.0.0.1

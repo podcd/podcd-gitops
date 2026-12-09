@@ -1,0 +1,8 @@
+# The role: scrape every agent's metrics.
+apiVersion: gitops.podcd.io/v1
+kind: Group
+metadata:
+  name: monitoring
+spec:
+  applications:
+    - prometheus

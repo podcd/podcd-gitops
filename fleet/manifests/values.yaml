@@ -1,0 +1,2 @@
+# Values more than one application reads. A host overrides any key in values/hosts/<host>/.
+network: apps

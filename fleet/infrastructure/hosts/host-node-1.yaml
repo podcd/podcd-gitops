@@ -1,0 +1,12 @@
+# The name is the agent's host: the hostname, or `host:` in agent.yaml.
+apiVersion: gitops.podcd.io/v1
+kind: Host
+metadata:
+  name: node-1
+spec:
+  environment: home
+  groups:
+    - edge
+    - forge
+  values:
+    - values/hosts/node-1/values-edge.yaml
