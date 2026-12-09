@@ -1,6 +1,3 @@
-# Zone-level values: what stays the same across dev and prd for this zone.
-# publicHostname is genuinely dmz-only - iso.yaml does not set it, and
-# applications/edge-api.yaml reads it with a template conditional block
-# rather than `required`, since iso hosts render that document too (see
-# values/common.yaml).
+# Same in dev and prd for this zone. dmz-only, so edge-api reads it with
+# `default`, not `required` (iso hosts render edge-api too).
 publicHostname: edge.example.com

@@ -1,0 +1,10 @@
+images:
+  gitea: docker.io/gitea/gitea:28.2.0-rootless
+
+gitea:
+  domain: git.example.internal
+  rootUrl: http://git.example.internal:8080/
+  # Plain HTTP on loopback; the LAN goes through Caddy.
+  httpPort: 3080
+  sshPort: 2222
+  memoryLimit: 512Mi

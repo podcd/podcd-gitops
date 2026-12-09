@@ -1,0 +1,4 @@
+prometheus:
+  podcdTargets:
+    - node-1.example.internal:9464
+    - node-2.example.internal:9464

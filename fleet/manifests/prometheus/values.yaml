@@ -1,0 +1,7 @@
+images:
+  prometheus: docker.io/prom/prometheus:v3.14.0
+
+prometheus:
+  retention: 15d
+  # Agents to scrape: each serves metrics when agent.yaml sets metricsAddress.
+  podcdTargets: []

@@ -1,0 +1,8 @@
+# The role: the host that serves HTTP to the LAN.
+apiVersion: gitops.podcd.io/v1
+kind: Group
+metadata:
+  name: edge
+spec:
+  applications:
+    - caddy

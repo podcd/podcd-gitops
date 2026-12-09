@@ -1,10 +1,5 @@
-# dmz is the public-facing zone: edge-api is published on all interfaces on
-# 443, with a stricter health check befitting something the internet can
-# reach. This is structural (which port, which interface), so it is an
-# override, not a value - it is the same for dmz-dev and dmz-prd.
-#
-# publicHostname, by contrast, is a value every dmz host shares regardless of
-# environment, so it lives here, in this Group's own `values:`.
+# Public zone. Which port and interface edge-api is published on is the same
+# in dev and prd: an override. publicHostname is a value: values/zones/dmz.yaml.
 apiVersion: gitops.podcd.io/v1
 kind: Group
 metadata:

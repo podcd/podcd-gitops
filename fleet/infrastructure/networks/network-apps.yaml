@@ -1,0 +1,7 @@
+# Pods on this network reach each other by pod name. Created before the first
+# pod that joins it starts; removed once no pod on the host names it.
+apiVersion: gitops.podcd.io/v1
+kind: Network
+metadata:
+  name: apps
+spec: {}

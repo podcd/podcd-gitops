@@ -1,0 +1,10 @@
+apiVersion: gitops.podcd.io/v1
+kind: Host
+metadata:
+  name: node-2
+spec:
+  environment: home
+  groups:
+    - monitoring
+  values:
+    - values/hosts/node-2/values-monitoring.yaml
